@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1087161359925",
+    "project_id": "biosentry-3dabf",
+    "storage_bucket": "biosentry-3dabf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087161359925:android:1eec68c3a6cd751b8a5b7c",
+        "android_client_info": {
+          "package_name": "com.example.biosentry_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1087161359925-gj1ejt15b098jr8un1fdbq046kv81hqa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqRzorZSJOo4tqrLT9exe070265VvOuZA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1087161359925-gj1ejt15b098jr8un1fdbq046kv81hqa.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1087161359925-1ls263a3ame159i4epqciqbtbnkrcios.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.biosentryMobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
